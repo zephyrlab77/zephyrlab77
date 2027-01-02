@@ -1,6 +1,6 @@
-# Hello, I'm zephyrlab77 👋
+# Hello, I'm Rizal Setiawan 👋
 
-I like building things, breaking them, and figuring out why — fewer dependencies, fewer surprises. Based in Cirebon.
+I like building things, breaking them, and figuring out why — fewer dependencies, fewer surprises. Based in Cirebon, Indonesia.
 
 <table>
   <tr>
@@ -13,9 +13,9 @@ I like building things, breaking them, and figuring out why — fewer dependenci
         <li>🤔 Thinking about data pipelines and practical dashboards</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/SvelteKit-fb923c?style=for-the-badge&logo=svelte&logoColor=white" alt="SvelteKit" />
-        <img src="https://img.shields.io/badge/Vite-fb923c?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/Drizzle-fb923c?style=for-the-badge&logo=drizzle&logoColor=white" alt="Drizzle" />
+        <img src="https://img.shields.io/badge/Supabase-5b94e4?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+        <img src="https://img.shields.io/badge/Next.js-5b94e4?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Postgres-5b94e4?style=for-the-badge&logo=postgresql&logoColor=white" alt="Postgres" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -27,15 +27,15 @@ I like building things, breaking them, and figuring out why — fewer dependenci
 
 **Currently**
 
-- 🔧 simplifying a config file
-- 🧮 double-checking an off-by-one
-- 🎮 one round, then back to code
+- 🐛 chasing a bug that only shows up on Fridays
+- ☀️ morning build, quiet logs
+- 🎨 tweaking a colour nobody notices
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/zephyrlab77?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/zephyrlab77"><img src="https://img.shields.io/badge/GitHub-@zephyrlab77-fb923c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/zephyrlab77"><img src="https://img.shields.io/badge/GitHub-@zephyrlab77-5b94e4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Building in public, one small commit at a time.</sub>
+<sub>Thanks for scrolling this far — happy to talk shop anytime.</sub>
